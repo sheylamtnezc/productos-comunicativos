@@ -23,9 +23,15 @@ En lugar de repetir lo mismo en tres lugares, dividimos el proyecto en **tres fo
 
 | Pieza | Formato y dónde se publica | A quién le habla | Qué busca lograr | Qué muestra con los datos |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Página Web Interactiva**<br>*(El centro del proyecto)* | Sitio web interactivo (*Pulso Digital*) | **Jóvenes de 15 a 25 años** que quieren explorar por su cuenta | Ser el espacio principal donde cualquiera pueda buscar su país, mover filtros y probar qué tanto sabe leer estadísticas. | Cómo creció el acceso entre `2015` y `2024`, la comparación entre mujeres y hombres en `40` países/regiones, el año exacto de cada dato y los límites de lo que se mide. |
-| **2. Reel / Video Corto**<br>*(Puerta de entrada rápida)* | Video vertical de **38 segundos** para Reels, TikTok o Shorts | **Jóvenes de 15 a 19 años** que ven videos rápidos en el teléfono | Llamar la atención en los primeros segundos con una pregunta cotidiana y llevar visitas hacia la página web. | Que en Latinoamérica no hay una regla única sobre quién usa más Internet (en Brasil o Ecuador `2025` el `%` de mujeres es mayor, y en El Salvador `2025` es mayor el de hombres) y que no todos los datos son del mismo año (como Cuba `2019`). |
-| **3. Carrusel de Instagram**<br>*(Lectura visual pausada)* | Carrusel de **6 imágenes** (`1080 × 1350 px`) para Instagram | **Jóvenes de 18 a 25 años** (estudiantes universitarios y curiosos por temas sociales) | Explicar de forma ordenada y fácil de guardar cómo está el acceso a Internet en la región e invitar a entrar al enlace de la bio. | El salto de la región en 10 años (`54,4 %` a `81,7 %`), las diferencias entre países en `2024` (de `95,59 %` en Chile a `58,62 %` en Honduras), lo que significa realmente el indicador y los datos por sexo. |
+| **1. Página Web Interactiva**<br>*(El centro del proyecto)* 
+URL: https://sheylamtnezc.github.io/pulso-digital/
+| Sitio web interactivo (*Pulso Digital*) | **Jóvenes de 15 a 25 años** que quieren explorar por su cuenta | Ser el espacio principal donde cualquiera pueda buscar su país, mover filtros y probar qué tanto sabe leer estadísticas. | Cómo creció el acceso entre `2015` y `2024`, la comparación entre mujeres y hombres en `40` países/regiones, el año exacto de cada dato y los límites de lo que se mide. |
+| **2. Reel / Video Corto**<br>*(Puerta de entrada rápida)* 
+URL: https://www.instagram.com/reel/Dgia2PKJUbx/?knvt=eTRheHFqMXV2YW9o
+| Video vertical de **38 segundos** para Reels, TikTok o Shorts | **Jóvenes de 15 a 19 años** que ven videos rápidos en el teléfono | Llamar la atención en los primeros segundos con una pregunta cotidiana y llevar visitas hacia la página web. | Que en Latinoamérica no hay una regla única sobre quién usa más Internet (en Brasil o Ecuador `2025` el `%` de mujeres es mayor, y en El Salvador `2025` es mayor el de hombres) y que no todos los datos son del mismo año (como Cuba `2019`). |
+| **3. Carrusel de Instagram**<br>*(Lectura visual pausada)* 
+URL: https://www.instagram.com/p/DgjYTUZjcHD/?evlk=eG10a2VwdTVkZmVz
+| Carrusel de **6 imágenes** (`1080 × 1350 px`) para Instagram | **Jóvenes de 18 a 25 años** (estudiantes universitarios y curiosos por temas sociales) | Explicar de forma ordenada y fácil de guardar cómo está el acceso a Internet en la región e invitar a entrar al enlace de la bio. | El salto de la región en 10 años (`54,4 %` a `81,7 %`), las diferencias entre países en `2024` (de `95,59 %` en Chile a `58,62 %` en Honduras), lo que significa realmente el indicador y los datos por sexo. |
 
 ---
 
